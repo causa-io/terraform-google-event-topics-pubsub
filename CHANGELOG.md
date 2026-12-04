@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+Features:
+
+- Support version `8.x` of the `google` Terraform provider.
+
 ## v0.2.2 (2025-09-12)
 
 Chores:
